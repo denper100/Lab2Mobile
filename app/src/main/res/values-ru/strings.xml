@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Лаб2Мобайл</string>
+    <string name="previous">Предыдущий</string>
+    <string name="next">Следующий</string>
+    <string name="image_desc">Изображение произведения</string>
+    <string name="art1_title">Звёздная ночь</string>
+    <string name="art1_artist">Винсент Ван Гог</string>
+    <string name="art1_desc">Картина ночного неба со звёздами</string>
+    <string name="art2_title">Мона Лиза</string>
+    <string name="art2_artist">Леонардо да Винчи</string>
+    <string name="art2_desc">Портрет женщины с загадочной улыбкой</string>
+    <string name="art3_title">Крик</string>
+    <string name="art3_artist">Эдвард Мунк</string>
+    <string name="art3_desc">Фигура, кричащая под закатным небом</string>
+</resources>
