@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Lab2Mobile</string>
+
+    <!-- Кнопки -->
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <!-- Описания -->
+    <string name="image_desc">Artwork image</string>
+
+    <!-- Произведение 1 -->
+    <string name="art1_title">Starry Night</string>
+    <string name="art1_artist">Vincent van Gogh</string>
+    <string name="art1_desc">Painting of a night sky with stars</string>
+
+    <!-- Произведение 2 -->
+    <string name="art2_title">Mona Lisa</string>
+    <string name="art2_artist">Leonardo da Vinci</string>
+    <string name="art2_desc">Portrait of a woman with mysterious smile</string>
+
+    <!-- Произведение 3 -->
+    <string name="art3_title">The Scream</string>
+    <string name="art3_artist">Edvard Munch</string>
+    <string name="art3_desc">A figure screaming under a sunset sky</string>
+</resources>
